@@ -1,0 +1,18 @@
+Fizzbuzz challenge
+
+print ("Welcome to Fizzbuzz") # This is the title of my assigment is appears first
+max_number = int (input("Enter maximum number:")) 
+for num in range (1, max_number + 1):
+    if num % 3==0 and  num % 5==0:
+        print(f"{num}-Fizzbuzz")
+        
+    elif num %3==0:
+         print(f"{num}-fizz")
+        
+    elif num %5==0:
+        print(f"{num}-buzz")
+    else:
+        print(num)
+
+        ##print(“{} Fizz”.format(i))
+        ## print("{int}Fizz".format(int))("Welcome to Fizzbuzz")) input ("Welcome to Fizzbuzz")
